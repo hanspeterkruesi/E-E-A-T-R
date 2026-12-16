@@ -44,8 +44,14 @@ During a massive global AI crawler audit peaking at over **903,000 unique visito
 
 ---
 
-### Audit 4: Transactional GEO Shift & Long-Term Retention Proof (December 2026)
-Moving beyond infrastructure stress tests, this study verifies the commercial impact of unified JSON-LD `@graph` architectures in non-personalized AI search (GEO). Within 14 days of deploying explicit `Service`, `PriceSpecification`, and `AudioObject` Proof-of-Work schemas across Spoke landing pages (`gitarrist.ch`, `pianist.ch`), AI search engines transitioned the creator from an *informational entity* to a *#1 transactional booking recommendation*—outranking major intermediary booking platforms, disambiguating young domains (`sternentherapie.com`), and demonstrating zero content decay over a 7-month retention window.
+### Audit 4: Sustained Multi-Week AI Crawler Load (November – December 2026)
+Following the initial 24-hour spike, the Genesis Node (`hanspeterkruesi.com`) absorbed a sustained 30-day ingestion wave totaling **4.5 million unique visitors** and **24.61 million requests** (Nov 16 – Dec 16, 2026). During the peak plateau (Nov 27 – Dec 6), the infrastructure handled **600,000 to over 1.5 million unique daily bot visitors** and up to **3.5 million daily requests**—even as uncached origin pass-through spiked (cache hit rate dropping below 15%). This empirically demonstrates the core thesis behind the **R-Factor (Resilience)**: implementing Google's E-E-A-T attracts massive, continuous AI crawler validation that would overwhelm standard solo-creator hosting without edge-level resilience.
+
+<img width="1387" height="821" alt="cloudflare" src="https://github.com/user-attachments/assets/5f12e393-015e-4db9-90b3-30e285e11e5f" />
+
+
+### Audit 5: Transactional GEO Shift & Long-Term Retention Proof (December 2026)
+Immediately following the multi-week crawler validation wave, this study verifies the commercial impact of unified JSON-LD `@graph` architectures in non-personalized AI search (GEO). Within 14 days of deploying explicit `Service`, `PriceSpecification`, and `AudioObject` Proof-of-Work schemas across Spoke landing pages (`gitarrist.ch`, `pianist.ch`), AI search engines transitioned the creator from an *informational entity* to a *#1 transactional booking recommendation*—outranking major intermediary booking platforms, disambiguating young domains (`sternentherapie.com`), and demonstrating zero content decay over a 7-month retention window.
 👉 *Read the Full Case Study: [`/docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md`](./docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md)*
 
 
