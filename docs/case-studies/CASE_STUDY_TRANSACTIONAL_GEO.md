@@ -190,3 +190,26 @@ All tests were conducted in private/incognito browser sessions to eliminate pers
 
 3. **Sustained Multi-Format Retention:** Auditing 7-month-old nodes confirms that linking video Proof-of-Work with a canonical Hub prevents content decay, holding top positions across both video and web results over time.
 
+
+## 4. Private Browser Verification Update (December 16, 2026)
+
+Following the E-E-A-T-R rollout and landing page refinements on `pianist.ch`, non-personalized verification in private browser mode (Google AI Mode / KI-Modus) was conducted for broad, single-term head queries (`gitarrist` and `pianist`) to test whether entity consolidation and service markup surface in unauthenticated answers[cite: 11, 12, 13].
+
+### Observed Results in Private Browser Mode
+* **Query `"gitarrist"`:**
+
+<img width="1867" height="802" alt="gitarrist" src="https://github.com/user-attachments/assets/fb273f10-75e5-453b-a884-3e6475835ed2" />
+
+
+  * Appears twice within the AI Mode response: once as a cited source on *Singer-Songwriter / Solo* (`gitarrist.ch`) and a second time in the Swiss / Zurich regional section (`gitarrist.ch (Hanspeter Krüsi, Egg ZH)`), mapping live performances as well as in-person and online instruction[cite: 10, 12].
+  * Appears in the right-hand source panel (`gitarrist.ch` – *"Hanspeter Krüsi – Schweizer Gitarrist & Komponist"*) directly beneath the general *Gitarrist – Wikipedia* card[cite: 10, 12].
+* **Query `"pianist"`:**
+
+<img width="1866" height="797" alt="pianist" src="https://github.com/user-attachments/assets/91f6bd15-48c9-4dd5-9941-dc8c840e0058" />
+
+
+  * Appears in the right-hand source panel (`pianist.ch` – *"Pianist Egg, Schweiz – Event Pianist, Klavierkonzerte ..."*, including pricing context `ab 350 CHF`) alongside broader Swiss directories (`eventzone.ch`), classical/media entries, and `chatagent.com`[cite: 13].
+
+### Key Takeaway
+Even at the top of the funnel—where single-word queries are heavily contested by encyclopedias, media portals, and booking aggregators—verified E-E-A-T-R entity linking enables AI search to surface both **authoritative topical context** and **concrete regional service identity** without browser personalization[cite: 10, 11, 12, 13]. Further crawl cycles are being monitored as the final `pianist.ch` spoke pages propagate[cite: 11].
+
