@@ -44,6 +44,11 @@ During a massive global AI crawler audit peaking at over **903,000 unique visito
 
 ---
 
+### Audit 4: Transactional GEO Shift & Long-Term Retention Proof (December 2026)
+Moving beyond infrastructure stress tests, this study verifies the commercial impact of unified JSON-LD `@graph` architectures in non-personalized AI search (GEO). Within 14 days of deploying explicit `Service`, `PriceSpecification`, and `AudioObject` Proof-of-Work schemas across Spoke landing pages (`gitarrist.ch`, `pianist.ch`), AI search engines transitioned the creator from an *informational entity* to a *#1 transactional booking recommendation*—outranking major intermediary booking platforms, disambiguating young domains (`sternentherapie.com`), and demonstrating zero content decay over a 7-month retention window.
+👉 *Read the Full Case Study: [`/docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md`](./docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md)*
+
+
 ## Operational Infrastructure
 To ensure absolute reliability, this protocol utilizes an automated verification system (**E-E-A-T-R Node Watcher**) running via GitHub Actions to continuously monitor reference nodes, validate JSON-LD graph compliance, and ensure decentralized network integrity across all registered nodes.
 
