@@ -211,5 +211,5 @@ Following the E-E-A-T-R rollout and landing page refinements on `pianist.ch`, no
   * Appears in the right-hand source panel (`pianist.ch` – *"Pianist Egg, Schweiz – Event Pianist, Klavierkonzerte ..."*, including pricing context `ab 350 CHF`) alongside broader Swiss directories (`eventzone.ch`), classical/media entries, and `chatagent.com`.
 
 ### Key Takeaway
-Even at the top of the funnel—where single-word queries are heavily contested by encyclopedias, media portals, and booking aggregators—verified E-E-A-T-R entity linking enables AI search to surface both **authoritative topical context** and **concrete regional service identity** without browser personalization. Further crawl cycles are being monitored as the final `pianist.ch` spoke pages propagate.
+Even at the top of the funnel—where single-word queries are heavily contested by encyclopedias, media portals, and booking aggregators—these results were achieved purely through JSON-LD optimization and consistent, machine-readable documentation of topic-specific authority proofs, without external backlinks or third-party articles. Verified E-E-A-T-R entity linking enables AI search to surface both **authoritative topical context** and **concrete regional service identity** without browser personalization. Further crawl cycles are being monitored as the final `pianist.ch` spoke pages propagate.
 
