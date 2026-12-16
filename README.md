@@ -1,7 +1,7 @@
 # E-E-A-T-R: The Human Sovereignty & Digital Resilience Protocol
 
 ## Purpose
-This protocol establishes an open, decentralized technical framework for verifying human-led content authority and digital system resilience in an AI-dominated information environment. It serves as the official reference specification and Genesis Node (NODE-001) for the E-E-A-T-R standard.
+E-E-A-T-R extends Google's established E-E-A-T guidelines by adding the missing infrastructure layer—**Resilience**—required to survive sustained AI crawler validation. This protocol establishes an open, decentralized technical framework for verifying human-led content authority and digital system stability in an AI-dominated information environment. It serves as the official reference specification and Genesis Node (NODE-001) for the E-E-A-T-R standard.
 
 ## Core Pillars
 - **Experience:** Verified human life-path and practical application.
