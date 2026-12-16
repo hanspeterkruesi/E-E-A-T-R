@@ -36,119 +36,119 @@ Previously, the tested landing pages functioned as standard informational pages 
 
 ```json
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
     {
-      "@type": "Service",
-      "@id": "https://pianist.ch",
-      "serviceType": "Bluespianist Live-Auftritte und Engagements",
-      "conformsTo": "https://e-e-a-t-r.com",
-      "provider": {
-        "@type": "LocalBusiness",
-        "@id": "https://pianist.ch",
-        "name": "pianist.ch",
-        "url": "https://pianist.ch",
-        "image": "https://pianist.ch",
-        "logo": "https://pianist.ch",
-        "telephone": "+41 79 604 54 46",
-        "priceRange": "ab 350 CHF - jede weitere Stunde 150 CHF",
-        "member": {
-          "@type": "Person",
-          "name": "Hanspeter Krüsi",
-          "@id": "https://hanspeterkruesi.com",
-          "jobTitle": "Professional Musician, Composer"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Weidstrasse 7",
-          "addressLocality": "Egg",
-          "addressRegion": "ZH",
-          "postalCode": "8132",
-          "addressCountry": "CH"
-        },
-        "sameAs": [
-          "https://instagram.com",
-          "https://facebook.com",
-          "https://youtube.com",
-          "https://youtube.com",
-          "https://hanspeterkruesi.com",
-          "https://farbmusik.com",
-          "https://colourmusic.org",
-          "https://gitarrist.ch",
-          "https://hpcrazy.com",
-          "https://music-pictures.com"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "email": "info@pianist.ch",
-          "telephone": "+41 79 604 54 46",
-          "contactType": "Buchungen & Management"
-        }
-      },
-      "description": "Professionelle Blues- und Klaviermusik für Bars, Clubs und Events in der gesamten Schweiz. Dargeboten von Hanspeter Krüsi.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Switzerland"
-      },
-      "offers": {
-        "@type": "Offer",
-        "description": "Live Blues- und Klaviermusik für Events in der Schweiz",
-        "url": "https://pianist.ch",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "price": 350,
-          "priceCurrency": "CHF",
-          "description": "ab 350 CHF - jede weitere Stunde 150 CHF"
-        }
-      }
-    },
-    {
-      "@type": "AudioObject",
-      "name": "Fondue Blues",
-      "description": "Eine schweizer Blues Piano Komposition von Hanspeter Krüsi als akustischer Proof of Work.",
-      "contentUrl": "https://pianist.ch",
-      "encodingFormat": "audio/mpeg",
-      "creator": {
-        "@type": "Person",
-        "@id": "https://hanspeterkruesi.com",
-        "name": "Hanspeter Krüsi"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://pianist.ch",
-      "dateModified": "2026-12-16",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Welcher musikalische Stil erwartet mich bei einem Blues-Piano-Auftritt?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Es erwartet Sie eine mitreissende Mischung aus gefühlvollem Blues, Boogie-Woogie und improvisierten Klavierstücken mit über drei Jahrzehnten Bühnenerfahrung."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "In welchen Regionen der Schweiz tritt Hanspeter Krüsi als Bluespianist auf?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Mit Basis in Egg (Zürich) tritt Hanspeter Krüsi in der gesamten Schweiz auf – darunter in Zürich, Bern, Basel, Luzern, Zug, St. Gallen sowie in der Romandie und im Tessin."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wie kann ich Hanspeter Krüsi für eine Bar, einen Club oder ein Event buchen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Anfragen können ganz unkompliziert per E-Mail an info@pianist.ch oder telefonisch unter 079 604 54 46 (+41 79 604 54 46) gerichtet werden."
-          }
-        }
-      ]
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Service",
+                "@id": "https://www.pianist.ch/bluespianist.html#service",
+                "serviceType": "Bluespianist Live-Auftritte und Engagements",
+                "provider": {
+                    "@type": "LocalBusiness",
+                    "@id": "https://www.pianist.ch/bluespianist.html#localbusiness",
+                    "name": "pianist.ch",
+                    "url": "https://www.pianist.ch",
+                    "image": "https://www.pianist.ch/bibliothek/bluespianist.jpg",
+                    "logo": "https://www.pianist.ch/images/pianist_logo.jpg",
+                    "telephone": "+41 79 604 54 46",
+                    "priceRange": "ab 350 CHF - jede weitere Stunde 150 CHF",
+                    "member": {
+                        "@type": "Person",
+                        "name": "Hanspeter Krüsi",
+                        "@id": "https://www.hanspeterkruesi.com/#person",
+                        "jobTitle": "Professional Musician, Composer"
+                    },
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Weidstrasse 7",
+                        "addressLocality": "Egg",
+                        "addressRegion": "ZH",
+                        "postalCode": "8132",
+                        "addressCountry": "CH"
+                    },
+                    "sameAs": [
+                        "https://www.instagram.com/pianist.ch/",
+                        "https://www.facebook.com/pianistch",
+                        "https://www.youtube.com/user/pianoagency",
+                        "https://www.youtube.com/@hpcrazy",
+                        "https://www.hanspeterkruesi.com",
+                        "https://www.farbmusik.com",
+                        "https://www.colourmusic.org",
+                        "https://www.gitarrist.ch",
+                        "https://www.hpcrazy.com",
+                        "https://www.music-pictures.com",
+                        "https://e-e-a-t-r.com/"
+                    ],
+                    "contactPoint": {
+                        "@type": "ContactPoint",
+                        "email": "info@pianist.ch",
+                        "telephone": "+41 79 604 54 46",
+                        "contactType": "Buchungen & Management"
+                    }
+                },
+                "description": "Professionelle Blues- und Klaviermusik für Bars, Clubs und Events in der gesamten Schweiz. Dargeboten von Hanspeter Krüsi.",
+                "areaServed": {
+                    "@type": "Country",
+                    "name": "Switzerland"
+                },
+                "offers": {
+                    "@type": "Offer",
+                    "description": "Live Blues- und Klaviermusik für Events in der Schweiz",
+                    "url": "https://www.pianist.ch/bluespianist.html",
+                    "priceSpecification": {
+                        "@type": "PriceSpecification",
+                        "price": 350,
+                        "priceCurrency": "CHF",
+                        "description": "ab 350 CHF - jede weitere Stunde 150 CHF"
+                    }
+                }
+            },
+            {
+                "@type": "AudioObject",
+                "name": "Fondue Blues",
+                "description": "Eine schweizer Blues Piano Komposition von Hanspeter Krüsi als akustischer Proof of Work.",
+                "contentUrl": "https://www.pianist.ch/pianomusik/fondue%20blues.mp3",
+                "encodingFormat": "audio/mpeg",
+                "creator": {
+                    "@type": "Person",
+                    "name": "Hanspeter Krüsi"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://www.pianist.ch/bluespianist.html#faq",
+                "dateModified": "2026-12-16",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Welcher musikalische Stil erwartet mich bei einem Blues-Piano-Auftritt?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Es erwartet Sie eine mitreissende Mischung aus gefühlvollem Blues, Boogie-Woogie und improvisierten Klavierstücken mit über drei Jahrzehnten Bühnenerfahrung."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "In welchen Regionen der Schweiz tritt Hanspeter Krüsi als Bluespianist auf?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Mit Basis in Egg (Zürich) tritt Hanspeter Krüsi in der gesamten Schweiz auf – darunter in Zürich, Bern, Basel, Luzern, Zug, St. Gallen sowie in der Romandie und im Tessin."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Wie kann ich Hanspeter Krüsi für eine Bar, einen Club oder ein Event buchen?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Anfragen können ganz unkompliziert per E-Mail an info@pianist.ch oder telefonisch unter 079 604 54 46 (+41 79 604 54 46) gerichtet werden."
+                        }
+                    }
+                ]
+            }
+        ]
     }
-  ]
-}
-</script>
+    </script>
+
 ```
 
 *(Note: In this refined schema, `conformsTo` is used on the `Service` node to reference `https://e-e-a-t-r.com`, keeping `sameAs` strictly reserved for identical entity profiles.)*
@@ -178,3 +178,15 @@ All tests were conducted in private/incognito browser sessions to eliminate pers
   2. **Inversion of Platform Hierarchy:** In the primary response paragraph, the AI prioritizes **direct inquiries to specialized Swiss artists** (*Hanspeter Krüsi*) for authentic concert/show experiences, relegating booking platforms (*Eventzone*) to secondary background-music comparisons.
 
 <img width="1916" height="802" alt="blues pianist buchen" src="https://github.com/user-attachments/assets/27ee4717-d516-4bd4-81a7-647a35bbef32" />
+
+### Case C: Long-Term Retention & Anti-Decay Stability (`"smoking funk blues guitar riff"`)
+* **Baseline Context:** A common critique of rapid SEO and GEO gains is temporary "freshness boosts" that decay after a few weeks. To verify long-term resilience, older instructional nodes within the Hub-and-Spoke ecosystem were audited after **7 months** in private/incognito mode.
+* **Observed Stability (7 Months Post-Publication):**
+  1. **Multi-Format SERP Dominance:** The network maintains top-of-page visibility across multiple formats simultaneously—holding **Organic Position #1** via the primary YouTube video (*YouTube · HPCrazy*, published 7 months prior), followed immediately below the AI Overview by the canonical Hub article on `hanspeterkruesi.com` (dated April 21, 2026), and reinforced further down by the corresponding YouTube Short.
+  2. **Zero Content Decay:** Coupling verifiable video performance (*Experience*) with a structured Hub entry prevents ranking erosion over time, proving that the architecture delivers sustained visibility rather than short-lived algorithmic spikes.
+
+<img width="1900" height="905" alt="smoking funk blues guitar riff" src="https://github.com/user-attachments/assets/f07251e0-835e-4fbe-b895-d2aa0a1f3fe2" />
+
+
+3. **Sustained Multi-Format Retention:** Auditing 7-month-old nodes confirms that linking video Proof-of-Work with a canonical Hub prevents content decay, holding top positions across both video and web results over time.
+
