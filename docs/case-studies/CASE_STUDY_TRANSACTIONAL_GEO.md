@@ -40,6 +40,53 @@ Previously, the tested landing pages functioned as standard informational pages 
         "@context": "https://schema.org",
         "@graph": [
             {
+                "@type": "Person",
+                "@id": "https://www.hanspeterkruesi.com/#person",
+                "name": "Hanspeter Krüsi",
+                "alternateName": ["HPCrazy", "Hanspeter Kruesi", "NODE-001"],
+                "jobTitle": "Schweizer Pianist, Gitarrist, Komponist & Musikpädagoge",
+                "description": "Genesis Node / Authority Entity (NODE-001) und professioneller Pianist, Gitarrist, Komponist und Musikpädagoge mit Sitz in Egg ZH – aktiv im professionellen Pianisten-Geschäft seit 1989.",
+                "url": "https://www.hanspeterkruesi.com/",
+                "sameAs": [
+                    "https://e-e-a-t-r.com/",
+                    "https://github.com/hanspeterkruesi/E-E-A-T-R",
+                    "https://www.hanspeterkruesi.com/",
+                    "https://www.gitarrist.ch",
+                    "https://www.hpcrazy.com",
+                    "https://www.farbmusik.com",
+                    "https://www.colourmusic.org",
+                    "https://www.music-pictures.com",
+                    "https://www.netlabel.ch",
+                    "https://www.instagram.com/pianist.ch/",
+                    "https://www.facebook.com/pianistch",
+                    "https://www.youtube.com/user/pianoagency",
+                    "https://www.youtube.com/@hpcrazy",
+                    "https://www.youtube.com/@Farbmusik",
+                    "https://music.apple.com/us/artist/pianist-ch/271772949",
+                    "https://open.spotify.com/intl-de/artist/7qE6TinpTkQJUeC76iFGHT"
+                ]
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://www.pianist.ch/bluespianist.html#webpage",
+                "url": "https://www.pianist.ch/bluespianist.html",
+                "name": "Bluespianist Hanspeter Krüsi - Authentische Blues- & Klaviermusik Schweiz",
+                "inLanguage": "de",
+                "dateModified": "2026-12-17",
+                "about": {
+                    "@id": "https://www.hanspeterkruesi.com/#person"
+                },
+                "mainEntity": {
+                    "@id": "https://www.pianist.ch/bluespianist.html#service"
+                },
+                "author": {
+                    "@id": "https://www.hanspeterkruesi.com/#person"
+                },
+                "isPartOf": {
+                    "@id": "https://pianist.ch/#website"
+                }
+            },
+            {
                 "@type": "Service",
                 "@id": "https://www.pianist.ch/bluespianist.html#service",
                 "serviceType": "Bluespianist Live-Auftritte und Engagements",
@@ -47,16 +94,16 @@ Previously, the tested landing pages functioned as standard informational pages 
                     "@type": "LocalBusiness",
                     "@id": "https://www.pianist.ch/bluespianist.html#localbusiness",
                     "name": "pianist.ch",
-                    "url": "https://www.pianist.ch",
+                    "url": "https://www.pianist.ch/bluespianist.html",
                     "image": "https://www.pianist.ch/bibliothek/bluespianist.jpg",
                     "logo": "https://www.pianist.ch/images/pianist_logo.jpg",
                     "telephone": "+41 79 604 54 46",
                     "priceRange": "ab 350 CHF - jede weitere Stunde 150 CHF",
+                    "founder": {
+                        "@id": "https://www.hanspeterkruesi.com/#person"
+                    },
                     "member": {
-                        "@type": "Person",
-                        "name": "Hanspeter Krüsi",
-                        "@id": "https://www.hanspeterkruesi.com/#person",
-                        "jobTitle": "Professional Musician, Composer"
+                        "@id": "https://www.hanspeterkruesi.com/#person"
                     },
                     "address": {
                         "@type": "PostalAddress",
@@ -66,24 +113,20 @@ Previously, the tested landing pages functioned as standard informational pages 
                         "postalCode": "8132",
                         "addressCountry": "CH"
                     },
-                    "sameAs": [
-                        "https://www.instagram.com/pianist.ch/",
-                        "https://www.facebook.com/pianistch",
-                        "https://www.youtube.com/user/pianoagency",
-                        "https://www.youtube.com/@hpcrazy",
-                        "https://www.hanspeterkruesi.com",
-                        "https://www.farbmusik.com",
-                        "https://www.colourmusic.org",
-                        "https://www.gitarrist.ch",
-                        "https://www.hpcrazy.com",
-                        "https://www.music-pictures.com",
-                        "https://e-e-a-t-r.com/"
-                    ],
                     "contactPoint": {
                         "@type": "ContactPoint",
                         "email": "info@pianist.ch",
                         "telephone": "+41 79 604 54 46",
                         "contactType": "Buchungen & Management"
+                    },
+                    "geo": {
+                        "@type": "GeoCoordinates",
+                        "latitude": 47.2996,
+                        "longitude": 8.6883
+                    },
+                    "areaServed": {
+                        "@type": "Country",
+                        "name": "Switzerland"
                     }
                 },
                 "description": "Professionelle Blues- und Klaviermusik für Bars, Clubs und Events in der gesamten Schweiz. Dargeboten von Hanspeter Krüsi.",
@@ -110,14 +153,13 @@ Previously, the tested landing pages functioned as standard informational pages 
                 "contentUrl": "https://www.pianist.ch/pianomusik/fondue%20blues.mp3",
                 "encodingFormat": "audio/mpeg",
                 "creator": {
-                    "@type": "Person",
-                    "name": "Hanspeter Krüsi"
+                    "@id": "https://www.hanspeterkruesi.com/#person"
                 }
             },
             {
                 "@type": "FAQPage",
                 "@id": "https://www.pianist.ch/bluespianist.html#faq",
-                "dateModified": "2026-12-16",
+                "dateModified": "2026-12-17",
                 "mainEntity": [
                     {
                         "@type": "Question",
