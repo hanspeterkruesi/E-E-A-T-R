@@ -54,7 +54,7 @@ Following the initial 24-hour spike, the Genesis Node (`hanspeterkruesi.com`) ab
 Immediately following the multi-week crawler validation wave, this study verifies the commercial impact of unified JSON-LD `@graph` architectures in non-personalized AI search (GEO). Within 14 days of deploying explicit `Service`, `PriceSpecification`, and `AudioObject` Proof-of-Work schemas across Spoke landing pages (`gitarrist.ch`, `pianist.ch`), AI search engines transitioned the creator from an *informational entity* to a *#1 transactional booking recommendation*—outranking major intermediary booking platforms, disambiguating young domains (`sternentherapie.com`), and demonstrating zero content decay over a 7-month retention window.
 👉 *Read the Full Case Study: [`/docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md`](./docs/case-studies/CASE_STUDY_TRANSACTIONAL_GEO.md)*
 
-- **[Case Study : Sub-Node Recognition in Generative AI Search (Dec 2026)](./docs/case-studies/case-study-subnode-recognition-ai-search.md)**  
+### [Case Study : Sub-Node Recognition in Generative AI Search (Dec 2026)](./docs/case-studies/case-study-subnode-recognition-ai-search.md)**  
   *Empirical evidence from an unpersonalized (incognito) AI Mode query demonstrating that Google's generative search resolves not only the E-E-A-T-R Root Node (`hanspeterkruesi.com` / `e-e-a-t-r.com`), but also explicitly lists the linked Sub-Nodes (`abtguitars.com`, `reprop.eu`, `stutzcare.ch`) ~2.5 months after integration.*
 
 
