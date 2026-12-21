@@ -57,6 +57,8 @@ Immediately following the multi-week crawler validation wave, this study verifie
 ### Case Study 1 : [Sub-Node Recognition in Generative AI Search (Dec 2026)](./docs/case-studies/case-study-subnode-recognition-ai-search.md)
 *Empirical evidence from an unpersonalized (incognito) AI Mode query demonstrating that Google's generative search resolves not only the E-E-A-T-R Root Node (`hanspeterkruesi.com` / `e-e-a-t-r.com`), but also explicitly lists the linked Sub-Nodes (`abtguitars.com`, `reprop.eu`, `stutzcare.ch`) ~2.5 months after integration.*
 
+### Case Study 2 : [Measurable Search Console Impact of E-E-A-T-R Optimization (Dec 2026)](./docs/case-studies/gsc-visibility-impact-2026.md)
+*Empirical Google Search Console data from two independent domains (`pianist.ch` and `gitarrist.ch`) captured ~2 weeks after E-E-A-T-R optimization. Documents impression growth up to **+817%** and consistent ranking improvements across competitive keywords (`blues pianist`, `blues gitarrist`, `gitarrist`, `jazz pianist`), alongside the Zero-Click shift in modern AI search.*
 
 ## Operational Infrastructure
 To ensure absolute reliability, this protocol utilizes an automated verification system (**E-E-A-T-R Node Watcher**) running via GitHub Actions to continuously monitor reference nodes, validate JSON-LD graph compliance, and ensure decentralized network integrity across all registered nodes.
