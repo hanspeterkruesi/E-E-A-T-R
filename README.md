@@ -60,6 +60,9 @@ Immediately following the multi-week crawler validation wave, this study verifie
 ### Case Study 2 : [Measurable Search Console Impact of E-E-A-T-R Optimization (Dec 2026)](./docs/case-studies/gsc-visibility-impact-2026.md)
 *Empirical Google Search Console data from two independent domains (`pianist.ch` and `gitarrist.ch`) captured ~2 weeks after E-E-A-T-R optimization. Documents impression growth up to **+817%** and consistent ranking improvements across competitive keywords (`blues pianist`, `blues gitarrist`, `gitarrist`, `jazz pianist`), alongside the Zero-Click shift in modern AI search.*
 
+### Case Study 3 : [Indexing Velocity & Multi-Format Entity Citation (Dec 2026)](./docs/case-studies/velocity-multi-format-orchestral-guitar-2026.md)
+*Unpersonalized (incognito) evidence demonstrating how a brand-new release ("Orchestral Guitar Instrumental") achieved Page-1 dominance within **7 days and without backlinks**: cited directly as a primary source in the AI Overview (pairing YouTube `@hpcrazy` and `hanspeterkruesi.com`), #2 in the video carousel, and #2 organically ahead of Spotify.*
+
 ## Operational Infrastructure
 To ensure absolute reliability, this protocol utilizes an automated verification system (**E-E-A-T-R Node Watcher**) running via GitHub Actions to continuously monitor reference nodes, validate JSON-LD graph compliance, and ensure decentralized network integrity across all registered nodes.
 
