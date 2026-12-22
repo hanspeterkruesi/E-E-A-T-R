@@ -1,5 +1,8 @@
 # E-E-A-T-R: The Human Sovereignty & Digital Resilience Protocol
 
+> **Architectural Philosophy & Scope:** E-E-A-T-R is grounded in systems theory, game theory, and cybernetics rather than isolated SEO scripts. For the conceptual foundation and why production configurations remain proprietary, see [PHILOSOPHY.md](./PHILOSOPHY.md).
+
+
 ## Purpose
 E-E-A-T-R extends Google's established E-E-A-T guidelines by adding the missing infrastructure layer—**Resilience**—required to survive sustained AI crawler validation. This protocol establishes an open, decentralized technical framework for verifying human-led content authority and digital system stability in an AI-dominated information environment. It serves as the official reference specification and Genesis Node (NODE-001) for the E-E-A-T-R standard.
 
