@@ -8,12 +8,12 @@ E-E-A-T-R extends Google's established E-E-A-T guidelines by adding the missing 
 
 ## Target Audience & The SME Infrastructure Paradox
 
-E-E-A-T-R is built specifically for **Small and Medium Enterprises (SMEs), independent specialists, and solo creators** who need to establish digital authority without enterprise IT budgets, paid link-building campaigns, or continuous ad spend.
+E-E-A-T-R is built specifically for Small and Medium Enterprises (SMEs), independent specialists, and solo creators who need to establish digital authority without enterprise IT budgets, paid link-building campaigns, or continuous ad spend.
 
-Google's original E-E-A-T model contains a critical blind spot for smaller businesses—the **SME Relevance Paradox**:
+Google's original E-E-A-T model contains a critical blind spot for smaller businesses—the **SME Infrastructure Paradox**:
 1. **Authority Attracts Bot Surges:** Once an SME achieves genuine E-E-A-T recognition, AI crawlers and scrapers immediately bombard the domain with millions of validation requests.
 2. **Standard Hosting Collapses:** While large corporations absorb this load with expensive server clusters and dedicated IT teams, affordable SME cloud hosting buckles under the pressure (latency spikes, timeouts, `5xx` errors).
-3. **Instant Loss of Trustworthiness (T):** The moment a server becomes unreachable or unstable during a crawler sweep, search engines downgrade its reliability—destroying the very **Trustworthiness (T)** the business worked to build.
+3. **Instant Loss of Trustworthiness (T):** The moment a server becomes unreachable or unstable during a crawler sweep, search engines downgrade its reliability—destroying the very Trustworthiness (T) the business worked to build.
 
 **The R-Factor (Resilience) breaks this cycle:** By offloading crawler verification to low-cost edge caching and WAF rules, SMEs achieve corporate-grade uptime and zero-backlink AI visibility on a standard hosting budget.
 
