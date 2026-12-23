@@ -23,6 +23,17 @@ The E-E-A-T-R network operates as a decentralized, verifiable trust topology anc
 
 ---
 
+### Admission Criteria & Anti-Slop Proof-of-Work
+
+E-E-A-T-R is designed specifically for real-world domain experts to assert their human authorship against synthetic mass content ("AI slop") without entering a losing content-volume war. 
+
+Unlike self-proclaimed trust badges, network admission enforces an **asymmetric verification barrier**:
+- **Mandatory External Primary Proofs:** Every node must substantiate its real-world expertise and authorship through verifiable, third-party anchors (e.g., official commercial registries, academic degrees/certifications, longitudinal video archives, ISRC/IFPI discographies, or documented product manuals).
+- **Machine-Readable Entity Resolution:** These off-site proofs are explicitly bound to the creator's domain via structured `sameAs`, `hasCredential`, and `@graph` JSON-LD relationships.
+- **Why Synthetic Actors Fail:** While AI generators can mimic text at scale, they cannot retroactively fabricate years of cross-referenced, third-party real-world footprints. Any entity unable to provide machine-readable external proof is excluded from the registry.
+
+---
+
 ## Empirical Evidence & System Audits
 
 This protocol is continuously subjected to real-world stress tests, proving that technical resilience and differential edge-shielding are mandatory requirements for modern digital authority. 
