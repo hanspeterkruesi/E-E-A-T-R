@@ -23,7 +23,7 @@ The E-E-A-T-R network operates as a decentralized, verifiable trust topology anc
 
 ---
 
-### Admission Criteria & Anti-Slop Proof-of-Work
+## Admission Criteria & Anti-Slop Proof-of-Work
 
 E-E-A-T-R is designed specifically for real-world domain experts to assert their human authorship against synthetic mass content ("AI slop") without entering a losing content-volume war. 
 
