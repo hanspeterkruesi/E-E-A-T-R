@@ -62,4 +62,4 @@ Approximately **48 hours (2 days)** after deploying the updated `index.html`:
 ---
 
 **Author:** Hanspeter Krüsi (`hanspeterkruesi.com` / `e-e-a-t-r.com`)  
-**License:** CC-BY-SA 4.0 
+**License:** CC-BY-SA 4.0  
